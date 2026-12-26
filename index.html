@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f5f4ef">
+<meta name="description" content="Shivam — Student, Developer and Creator. Building my own universe, one idea at a time.">
+<title>itsxshivamverse — Shivam</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f7f5ff;--ink:#241b35;--muted:#81788f;--line:#e3dced;--accent:#9876D8;--panel:#eee9f8;--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif;--mono:"DM Mono",monospace}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1160px,calc(100% - 64px));margin:auto}.topbar{height:78px;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;background:rgba(247,245,255,.9);backdrop-filter:blur(16px);z-index:20}.nav{display:flex;align-items:center;justify-content:space-between}.brand{font-weight:700;letter-spacing:-.06em;font-size:21px}.brand span{color:#9876d8}.navlinks{display:flex;gap:30px;align-items:center;font-size:13px;color:#756b85}.navlinks a:hover{color:#111}.nav-cta{border:1px solid var(--ink);padding:11px 17px;border-radius:30px;color:var(--ink)!important}.menu-btn{display:none;border:0;background:none;font-size:23px}.hero{padding:112px 0 94px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 88% 12%,rgba(152,118,216,.22),transparent 38%),var(--paper)}.hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:50px;align-items:end}.eyebrow,.kicker{font:11px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.eyebrow{display:flex;align-items:center;gap:10px}.dot{width:7px;height:7px;background:#9876d8;border-radius:50%;box-shadow:0 0 0 5px #9876d820}.hero h1{font-size:clamp(66px,10vw,132px);line-height:.91;letter-spacing:-.085em;font-weight:500;margin:30px 0 25px}.hero h1 em{font-family:var(--serif);font-weight:500;letter-spacing:-.07em}.hero-copy{font-size:18px;line-height:1.7;color:#756b85;max-width:480px}.hero-copy strong{color:var(--ink);font-weight:600}.hero-actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:12px;padding:14px 20px;border-radius:40px;font-size:13px;font-weight:600;border:1px solid var(--ink);transition:.2s}.btn-dark{background:var(--ink);color:white}.btn-dark:hover{background:#49366b;transform:translateY(-2px)}.btn-light:hover{background:var(--panel);transform:translateY(-2px)}.hero-side{border-left:1px solid var(--line);padding:8px 0 8px 34px;align-self:end}.side-label{font:10px var(--mono);color:var(--muted);letter-spacing:.12em;text-transform:uppercase}.side-note{font:22px/1.45 var(--serif);margin:14px 0 28px}.side-meta{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:14px;font:10px var(--mono);color:var(--muted);text-transform:uppercase;letter-spacing:.08em}.orbit{position:absolute;width:360px;height:360px;border:1px solid #e7dff2;border-radius:50%;right:-180px;top:30px;pointer-events:none}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #e7dff2;border-radius:50%;inset:35px}.orbit:after{inset:75px}.ticker{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;overflow:hidden;white-space:nowrap;color:#777970;font:10px var(--mono);letter-spacing:.14em;text-transform:uppercase}.ticker span{margin:0 28px}.ticker b{color:#9876d8;font-weight:400}.section{padding:105px 0;border-bottom:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:flex-start;gap:30px;margin-bottom:55px}.section-num{font:11px var(--mono);color:var(--muted)}h2{font-size:clamp(42px,6vw,72px);letter-spacing:-.07em;line-height:1;margin:14px 0 0;font-weight:500}h2 em{font-family:var(--serif);font-weight:500}.section-intro{max-width:320px;color:var(--muted);font-size:14px;line-height:1.8;margin-top:24px}.about-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:90px}.about-mark{background:linear-gradient(145deg,#d9caff,#b99be9);aspect-ratio:4/5;max-width:330px;border-radius:3px;display:flex;flex-direction:column;justify-content:space-between;padding:22px;position:relative;overflow:hidden}.about-mark:after{content:"S";font:clamp(180px,28vw,310px)/.8 var(--serif);letter-spacing:-.12em;position:absolute;bottom:-20px;right:10px;color:#20211e;opacity:.9}.mark-top,.mark-bottom{font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;position:relative;z-index:1}.about-text{font-size:clamp(20px,2.4vw,29px);line-height:1.55;letter-spacing:-.035em}.about-text p{margin:0 0 24px}.about-text em{font-family:var(--serif);font-weight:500}.about-sub{font-size:14px;line-height:1.9;color:var(--muted);max-width:600px;margin-top:32px}.chips{display:flex;gap:9px;flex-wrap:wrap;margin-top:28px}.chip{border:1px solid var(--line);padding:9px 13px;border-radius:30px;font:10px var(--mono);color:#756b85;text-transform:uppercase;letter-spacing:.06em}.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{border:1px solid var(--line);padding:25px;min-height:290px;display:flex;flex-direction:column;justify-content:space-between;transition:.25s;background:rgba(255,255,255,.55)}.project:hover{background:#ffffff;transform:translateY(-4px);border-color:#c9b9e5}.project-top{display:flex;justify-content:space-between;color:var(--muted);font:10px var(--mono);text-transform:uppercase;letter-spacing:.1em}.project-icon{width:44px;height:44px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:19px}.project h3{font-size:27px;letter-spacing:-.055em;font-weight:500;margin:30px 0 9px}.project p{font-size:13px;line-height:1.7;color:var(--muted);max-width:390px;margin:0}.project-foot{display:flex;justify-content:space-between;align-items:center;margin-top:28px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}.arrow{font-size:18px}.timeline{border-top:1px solid var(--line)}.mile{display:grid;grid-template-columns:130px 1fr 1fr;gap:25px;padding:25px 0;border-bottom:1px solid var(--line);align-items:start}.mile-date{font:11px var(--mono);color:var(--muted)}.mile h3{font-size:20px;font-weight:500;letter-spacing:-.04em;margin:0}.mile p{font-size:13px;line-height:1.7;color:var(--muted);margin:0}.writing-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.note{padding:25px;border:1px solid var(--line);min-height:190px;display:flex;flex-direction:column;justify-content:space-between}.note small{font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}.note h3{font:24px/1.3 var(--serif);font-weight:500;max-width:400px;margin:25px 0}.note span{font:10px var(--mono);color:var(--muted)}.contact{background:var(--ink);color:var(--paper);padding:90px 0}.contact .kicker{color:#c5b9d9}.contact h2{font-size:clamp(52px,8vw,100px);max-width:850px;margin:24px 0 35px}.contact h2 em{color:var(--accent)}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:30px;border-top:1px solid #67577e;padding-top:25px}.contact-row p{color:#c5b9d9;font-size:13px;line-height:1.7;max-width:340px}.contact .btn{background:var(--accent);border-color:var(--accent);color:var(--ink)}.footer{padding:25px 0;background:var(--ink);color:#c5b9d9;border-top:1px solid #67577e}.footer-row{display:flex;justify-content:space-between;gap:20px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}.socials{display:flex;gap:20px}.socials a:hover{color:var(--accent)}.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}.backtop{position:fixed;right:22px;bottom:22px;width:42px;height:42px;border:1px solid var(--line);border-radius:50%;background:var(--paper);display:grid;place-items:center;z-index:10;opacity:0;pointer-events:none;transition:.2s}.backtop.show{opacity:1;pointer-events:auto}
+@media(max-width:760px){.wrap{width:min(100% - 38px,600px)}.topbar{height:66px}.navlinks{display:none;position:absolute;top:65px;left:0;right:0;background:var(--paper);padding:22px 20px 28px;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:20px}.navlinks.open{display:flex}.menu-btn{display:block}.hero{padding:80px 0 65px}.hero-grid{grid-template-columns:1fr;gap:48px}.hero h1{font-size:clamp(64px,17vw,100px)}.hero-copy{font-size:16px}.hero-side{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.side-note{max-width:330px}.orbit{right:-260px;top:90px}.section{padding:75px 0}.section-head{display:block;margin-bottom:38px}.section-intro{margin-top:18px}.about-grid{grid-template-columns:1fr;gap:35px}.about-mark{max-width:100%;aspect-ratio:16/9}.about-mark:after{font-size:230px;bottom:-22px}.about-text{font-size:22px}.cards,.writing-grid{grid-template-columns:1fr}.project{min-height:260px}.mile{grid-template-columns:75px 1fr;gap:12px}.mile p{grid-column:2}.contact{padding:72px 0}.contact-row{align-items:flex-start;flex-direction:column}.footer-row{flex-direction:column}.socials{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">itsxshivam<span>.</span></a>
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a><a href="#projects">Projects</a><a href="#journey">Journey</a><a href="#writing">Writing</a><a class="nav-cta" href="#contact">Let's connect ↗</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+  </div>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="orbit"></div>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow"><i class="dot"></i> Student · Developer · Creator</div>
+      <h1>Hey, I'm<br><em>Shivam.</em></h1>
+      <p class="hero-copy">Building my own universe, <strong>one idea at a time.</strong> I’m a curious mind exploring technology, creating things, and documenting the journey along the way.</p>
+      <div class="hero-actions"><a class="btn btn-dark" href="#projects">Explore my work <span>↗</span></a><a class="btn btn-light" href="#about">A little about me <span>↓</span></a></div>
+    </div>
+    <aside class="hero-side">
+      <div class="side-label">A note from Shivam</div>
+      <p class="side-note">“Not here to have it all figured out. Here to keep learning, building, and becoming.”</p>
+      <div class="side-meta"><span>Currently evolving</span><span>IN · 2027</span></div>
+    </aside>
+  </div>
+</section>
+<div class="ticker"><div class="wrap">CURIOUS BY DEFAULT <b>✳</b><span>BUILDING WITH PURPOSE</span><b>✳</b><span>LEARNING EVERY DAY</span><b>✳</b><span>THIS IS MY LITTLE CORNER OF THE INTERNET</span></div></div>
+<section class="section" id="about">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="section-num">01 / ABOUT</div><h2>A work in<br><em>progress.</em></h2></div><p class="section-intro">A little context about the person behind the screen. Still learning, still experimenting, always curious.</p></div>
+  <div class="about-grid">
+   <div class="about-mark reveal"><div class="mark-top">The Shivamverse<br>Est. 2027</div><div class="mark-bottom">A universe of ideas ↗</div></div>
+   <div class="reveal"><div class="about-text"><p>I'm Shivam — a <em>student, developer, and creator</em> who believes every big thing starts with a small idea.</p><p>I enjoy exploring how things work, turning concepts into projects, and finding new ways to express what I'm learning.</p></div><p class="about-sub">This space is my evolving digital home: part portfolio, part notebook, part playground. You'll find the things I'm building, the lessons I'm collecting, and the milestones that make the journey worth it.</p><div class="chips"><span class="chip">Always learning</span><span class="chip">Web & technology</span><span class="chip">Creative thinking</span><span class="chip">Building things</span></div></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="projects">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="section-num">02 / SELECTED WORK</div><h2>Ideas made<br><em>real.</em></h2></div><p class="section-intro">A growing collection of experiments, projects, and things I've put into the world. More to come.</p></div>
+  <div class="cards">
+   <article class="project reveal"><div class="project-top"><span>01 / Web project</span><span class="project-icon">✳</span></div><div><h3>JEE Command Center</h3><p>A personal dashboard concept for planning study sessions, tracking chapters, and making progress visible.</p></div><div class="project-foot"><span>Planning · Productivity</span><span class="arrow">↗</span></div></article>
+   <article class="project reveal"><div class="project-top"><span>02 / Digital space</span><span class="project-icon">⌘</span></div><div><h3>itsxshivamverse</h3><p>This website — a home for my work, ideas, milestones, and the journey behind them.</p></div><div class="project-foot"><span>Design · Personal brand</span><span class="arrow">↗</span></div></article>
+   <article class="project reveal"><div class="project-top"><span>03 / Content</span><span class="project-icon">▶</span></div><div><h3>Creator's Corner</h3><p>A space for sharing ideas, documenting what I learn, and creating content around the journey.</p></div><div class="project-foot"><span>Storytelling · Video</span><span class="arrow">↗</span></div></article>
+   <article class="project reveal"><div class="project-top"><span>04 / Coming soon</span><span class="project-icon">＋</span></div><div><h3>Next big idea</h3><p>Every new skill opens another door. This slot is waiting for the next thing I bring to life.</p></div><div class="project-foot"><span>In the making</span><span class="arrow">↗</span></div></article>
+  </div>
+ </div>
+</section>
+<section class="section" id="journey">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="section-num">03 / THE JOURNEY</div><h2>Small steps.<br><em>Big picture.</em></h2></div><p class="section-intro">The timeline is just getting started. I'll keep adding the moments, lessons, and milestones that shape my story.</p></div>
+  <div class="timeline">
+   <div class="mile reveal"><div class="mile-date">2027 — NOW</div><h3>Building my digital home</h3><p>Creating itsxshivamverse as a place to bring my identity, projects, and ideas together.</p></div>
+   <div class="mile reveal"><div class="mile-date">ONGOING</div><h3>Learning by doing</h3><p>Exploring technology, sharpening skills, and turning curiosity into practical experiments.</p></div>
+   <div class="mile reveal"><div class="mile-date">UP NEXT</div><h3>More things to create</h3><p>New projects, new experiences, and plenty of lessons still waiting to happen.</p></div>
+  </div>
+ </div>
+</section>
+<section class="section" id="writing">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="section-num">04 / NOTES & THOUGHTS</div><h2>Things on<br><em>my mind.</em></h2></div><p class="section-intro">A place for ideas, reflections, and lessons worth keeping. These are starter notes until I publish the real stories.</p></div>
+  <div class="writing-grid">
+   <article class="note reveal"><small>NOTE 001 · MINDSET</small><h3>Every expert was once a beginner who kept going.</h3><span>AN ONGOING REMINDER ↗</span></article>
+   <article class="note reveal"><small>NOTE 002 · CREATIVITY</small><h3>Make things. Learn from them. Make them better.</h3><span>A SIMPLE CREATIVE LOOP ↗</span></article>
+  </div>
+ </div>
+</section>
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div class="kicker">05 / GET IN TOUCH</div>
+  <h2>Have an idea?<br>Let's make <em>something.</em></h2>
+  <div class="contact-row"><p>I'm always open to interesting conversations, creative collaborations, and meeting people who love building things.</p><a class="btn" href="mailto:hello@itsxshivamverse.com">Say hello <span>↗</span></a></div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-row"><span>© <span id="year"></span> SHIVAM · ITSXSHIVAMVERSE</span><div class="socials"><a href="#home">BACK TO TOP ↑</a><a href="https://instagram.com/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a><a href="https://github.com/" target="_blank" rel="noreferrer">GITHUB ↗</a></div><span>MADE WITH CURIOSITY ✳</span></div></footer>
+<a href="#home" class="backtop" id="backtop" aria-label="Back to top">↑</a>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>{nav.classList.toggle('open');menuBtn.textContent=nav.classList.contains('open')?'×':'☰'});
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.textContent='☰'}));
+document.getElementById('year').textContent=new Date().getFullYear();
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const back=document.getElementById('backtop');window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>500));
+</script>
+</body>
+</html>
